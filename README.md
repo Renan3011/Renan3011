@@ -6,6 +6,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Da+interface+ao+back-end.;Transformando+ideias+em+aplica%C3%A7%C3%B5es.;Aprendendo%2C+construindo+e+evoluindo." alt="Animação: da interface ao back-end; transformando ideias em aplicações; aprendendo, construindo e evoluindo." />
 
+<br />
+
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="420" alt="Animação de um programador trabalhando em sua mesa, com monitores exibindo código." />
+
+<br />
+
 **Código com propósito. Curiosidade para ir além.**
 
 [LinkedIn](https://www.linkedin.com/in/renan3010) · [E-mail](mailto:renancassoli423@gmail.com) · [Projetos](https://github.com/Renan3011?tab=repositories)
