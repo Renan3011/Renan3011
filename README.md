@@ -53,14 +53,18 @@ Atuo no desenvolvimento e na evolução de aplicações de gestão, com funciona
 
 🌱 **Evoluir a cada entrega** — aprofundar conhecimentos em organização de código, testes e desenvolvimento de aplicações.
 
-## Onde tudo começou
+## Desenvolvimento que faz parte do meu dia a dia
 
-Estes projetos registram meus primeiros passos no desenvolvimento web e fazem parte da minha evolução:
+Meu foco está em aplicações de gestão que ajudam a organizar processos e facilitar a rotina de quem usa o sistema.
 
-| Projeto | O que você encontra |
+| Frente | O que desenvolvo |
 | --- | --- |
-| [Formulário com HTML e CSS](https://github.com/Renan3011/Novo-formulario-HTML5-CSS3) | Prática de estruturação e estilização de interfaces. [Ver demonstração ↗](https://renan3011.github.io/Novo-formulario-HTML5-CSS3/) |
-| [Projeto Login](https://github.com/Renan3011/Projeto-login) | Estudos de interface para uma tela de login. |
+| 🖥️ Experiência de uso | Interfaces, formulários e navegação com React e TypeScript. |
+| ⚙️ Regras de negócio | APIs e funcionalidades com Node.js e NestJS. |
+| 🗃️ Dados conectados | Persistência e integração de dados com PostgreSQL e Prisma. |
+| 📊 Gestão na prática | Fluxos de agendamento, estoque, financeiro e relatórios. |
+
+Cada funcionalidade é uma oportunidade de unir visão do produto, cuidado com a experiência e evolução técnica.
 
 ---
 
