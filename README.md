@@ -1,33 +1,75 @@
-# Olá, eu sou o Renan 👋
+<div align="center">
 
-💻 Estudante de Análise e Desenvolvimento de Sistemas  
-🌐 Focado em desenvolvimento Web  
-📚 Atualmente aprendendo HTML, CSS e JavaScript  
+# Oi, eu sou o Renan 👋
 
----
+### Desenvolvedor de Aplicativos Júnior
 
-## 🚀 Tecnologias que estou aprendendo
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Da+interface+ao+back-end.;Transformando+ideias+em+aplica%C3%A7%C3%B5es.;Aprendendo%2C+construindo+e+evoluindo." alt="Animação: da interface ao back-end; transformando ideias em aplicações; aprendendo, construindo e evoluindo." />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+**Código com propósito. Curiosidade para ir além.**
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/renan3010) · [E-mail](mailto:renancassoli423@gmail.com) · [Projetos](https://github.com/Renan3011?tab=repositories)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
----
-## 🚀 Projetos
-
-🔹 [Tela de Login HTML e CSS](https://renan3011.github.io/Novo-formulario-HTML5-CSS3/)
-
-🔹 [Repositório do Projeto](https://github.com/Renan3011/Novo-formulario-HTML5-CSS3)
-
-🔹 [Projeto Login](https://github.com/Renan3011/Projeto-login)
+</div>
 
 ---
 
-## 📫 Contato
+## Um pouco sobre mim
 
-📧 renancassoli423@gmail.com  
-💼 LinkedIn: www.linkedin.com/in/renan3010
+Sou **Desenvolvedor de Aplicativos Júnior** e estudante de **Análise e Desenvolvimento de Sistemas**. Minha trajetória começou com HTML, CSS e JavaScript e hoje passa pelo desenvolvimento de aplicações web, conectando interfaces, APIs e dados.
 
+Gosto de entender como as peças se encaixam e de transformar esse aprendizado em soluções úteis. Estou construindo minha experiência com prática, atenção aos detalhes e disposição para aprender a cada entrega.
 
+## Meu universo de desenvolvimento
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+</p>
+
+- **Interfaces:** React, TypeScript, Tailwind CSS e Vite.
+- **Back-end:** Node.js, NestJS e integração com APIs.
+- **Dados e ferramentas:** PostgreSQL, Prisma, Git e GitHub.
+- **Qualidade:** contato com Jest, Vitest e Playwright no fluxo de desenvolvimento.
+- **Minha base:** HTML, CSS e JavaScript.
+
+## Na prática
+
+Atuo no desenvolvimento e na evolução de aplicações de gestão, com funcionalidades que conectam a operação do dia a dia ao software:
+
+- Telas, formulários, cadastros e fluxos de agendamento.
+- Integração entre front-end, APIs e banco de dados.
+- Rotinas de estoque, financeiro e relatórios.
+- Correções, validações e melhorias na navegação e na experiência de uso.
+
+## O que me move no trabalho
+
+🧩 **Conectar as partes** — entender o caminho entre a interação na tela, as regras da aplicação e os dados.
+
+🔎 **Resolver problemas** — investigar comportamentos, corrigir falhas e melhorar a experiência de uso.
+
+🌱 **Evoluir a cada entrega** — aprofundar conhecimentos em organização de código, testes e desenvolvimento de aplicações.
+
+## Onde tudo começou
+
+Estes projetos registram meus primeiros passos no desenvolvimento web e fazem parte da minha evolução:
+
+| Projeto | O que você encontra |
+| --- | --- |
+| [Formulário com HTML e CSS](https://github.com/Renan3011/Novo-formulario-HTML5-CSS3) | Prática de estruturação e estilização de interfaces. [Ver demonstração ↗](https://renan3011.github.io/Novo-formulario-HTML5-CSS3/) |
+| [Projeto Login](https://github.com/Renan3011/Projeto-login) | Estudos de interface para uma tela de login. |
+
+---
+
+<div align="center">
+
+**Vamos trocar uma ideia?**
+
+[LinkedIn](https://www.linkedin.com/in/renan3010) · [renancassoli423@gmail.com](mailto:renancassoli423@gmail.com)
+
+<sub>Em construção, assim como todo bom projeto. 🚀</sub>
+
+</div>
